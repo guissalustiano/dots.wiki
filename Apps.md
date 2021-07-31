@@ -1,3 +1,4 @@
+## CLI
 - [bat](https://github.com/sharkdp/bat) - modern `cat`
 - [exa](https://github.com/ogham/exa) - modern `ls`
 - [fd](https://github.com/sharkdp/fd) - modern `find`
@@ -14,3 +15,19 @@
 - [fuck](https://github.com/nvbn/thefuck) - corrects your previous console command
 - [youtube-dl](https://github.com/ytdl-org/youtube-dl) - download youtube video
 - [pulsemixer](https://github.com/GeorgeFilipkin/pulsemixer) - mixer for pulseaudio
+- [bw](https://bitwarden.com/help/article/cli/)  - Bitwarden CLI
+- [neofetch](https://github.com/dylanaraps/neofetch) - System information tool
+- [ranger](https://github.com/ranger/ranger) - Filemanager
+- [spotifyd](https://github.com/Spotifyd/spotifyd) & [spotify-tui](https://github.com/Rigellute/spotify-tui) - spotify
+
+## Others
+- [flameshot](#) - printscreen
+- Firefox Developer Edition
+  - Vimium
+  - DarkRead
+  - Notion
+  - AdBlock Ultimade
+  - Bitwarden
+  - Google Translate
+  - Video Speed Controller
+  - Absolute Enable Right Click & Copy
