@@ -1,0 +1,16 @@
+- [bat](https://github.com/sharkdp/bat) - modern `cat`
+- [exa](https://github.com/ogham/exa) - modern `ls`
+- [fd](https://github.com/sharkdp/fd) - modern `find`
+- [procs](https://github.com/dalance/procs) - modern `ps`
+- [sd](https://github.com/chmln/sd) - modern `sed`
+- [dust](https://github.com/bootandy/dust) - modern `du`
+- [ripgrip](https://github.com/BurntSushi/ripgrep) - modern `greep`
+- [tokei](https://github.com/XAMPPRocky/tokei) - code metrics
+- [hyperfine](https://github.com/sharkdp/hyperfine) - breachmark tool
+- [tealdeer](https://github.com/dbrgn/tealdeer) - modern `tldr`
+- [bandwhich](https://github.com/imsnif/bandwhich) - bandwhich monitoring
+- [gh](https://cli.github.com/) - github cli
+- [trans](https://github.com/soimort/translate-shell) - translate shell
+- [fuck](https://github.com/nvbn/thefuck) - corrects your previous console command
+- [youtube-dl](https://github.com/ytdl-org/youtube-dl) - download youtube video
+- [pulsemixer](https://github.com/GeorgeFilipkin/pulsemixer) - mixer for pulseaudio
