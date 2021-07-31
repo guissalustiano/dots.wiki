@@ -9,7 +9,6 @@
   - alsa-utils
   - pulseaudio
   - pulseaudio-alsa
-  - [pulsemixer](https://github.com/GeorgeFilipkin/pulsemixer)
 
 ## Terminal
   - Alacritty
