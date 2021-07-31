@@ -21,7 +21,8 @@
   - Theme: [ayu](https://github.com/jesse-c/ayu-alacritty/blob/master/alacritty-ayu-dark.yml)
   - Font: [Meslo NF](https://aur.archlinux.org/packages/ttf-meslo-nerd-font-powerlevel10k/)
 
-## Window manager
-  - Xmonad
-  - Xmobar
+## Windows
+  - Xmonad - tilling windows manager
+  - Xmobar - windows bar
+  - [dunst](https://github.com/dunst-project/dunst) - notification daemon
   - [RunOrRaisePrompt](https://hackage.haskell.org/package/xmonad-contrib-0.16/docs/XMonad-Prompt-RunOrRaise.html) - dmenu
