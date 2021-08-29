@@ -24,5 +24,6 @@
 ## Windows
   - Xmonad - tilling windows manager
   - Xmobar - windows bar
-  - [dunst](https://github.com/dunst-project/dunst) - notification daemon
   - [RunOrRaisePrompt](https://hackage.haskell.org/package/xmonad-contrib-0.16/docs/XMonad-Prompt-RunOrRaise.html) - dmenu
+  - [dunst](https://github.com/dunst-project/dunst) or [wired](https://github.com/Toqozz/wired-notify) - notification daemon
+  - [batify](https://github.com/Ventto/batify) - batery notification
